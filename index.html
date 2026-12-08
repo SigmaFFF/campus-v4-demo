@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#b9cfe9">
+  <title>毕业季·任意门｜校园记忆共创计划</title>
+  <link rel="icon" type="image/png" href="campus-v4/28727-lion.png">
+  <link rel="stylesheet" href="campus-v4/explore.css?v=9">
+  <link rel="stylesheet" href="campus-v4/ending/endings.css?v=1">
+  <link rel="preload" as="image" href="campus-v4/welcome.png" fetchpriority="high">
+</head>
+<body>
+  <section id="welcome" aria-labelledby="coverTitle">
+    <h1 id="coverTitle" class="sr">用任意门打开你的毕业季 · 校园记忆共创计划</h1>
+    <div class="cover-poster">
+      <svg class="cover-art" viewBox="0 0 361 783" aria-hidden="true">
+        <image id="coverArt" href="campus-v4/welcome.png" width="361" height="783"/>
+        <svg x="85" y="364" width="188" height="23" viewBox="81 364 3 23" preserveAspectRatio="none"><use href="#coverArt"/></svg>
+        <text x="179" y="382.5" fill="#142337" text-anchor="middle" font-size="19" font-weight="750" letter-spacing="3">校园记忆共创计划</text>
+        <svg x="138" y="697" width="125" height="27" viewBox="134 697 3 27" preserveAspectRatio="none"><use href="#coverArt"/></svg>
+        <text x="140" y="719" fill="#fff7e5" font-size="21" font-weight="750" letter-spacing="1">开始探索</text>
+        <path d="M243 711h14m-6-6 6 6-6 6" stroke="#fff7e5" stroke-width="2.7" fill="none"/>
+      </svg>
+      <button id="begin" class="cover-target" type="button" aria-label="开始探索"></button>
+      <button id="swipeBegin" class="cover-target" type="button" aria-label="向左滑动，进入校园"></button>
+      <p id="coverError" role="status" hidden></p>
+    </div>
+    <button id="coverSound" type="button" aria-pressed="false">♪ 开启配乐</button>
+  </section>
+  <main id="exploration" hidden inert>
+    <section id="stage" aria-label="校园探索" data-phase="loading">
+      <img id="back" alt="校门" src="campus-v4/live/28727-back.webp" draggable="false">
+      <div id="lettering" aria-hidden="true"></div>
+      <div id="lane" role="group" aria-label="校园记忆弹幕"></div>
+      <button id="lion" type="button" aria-label="点一点小花狮"><img alt="" draggable="false"><span id="sparkles" aria-hidden="true"></span></button>
+      <div id="actions">
+        <button data-control="next" aria-label="前往下一地点"></button>
+        <button data-control="sign" aria-label="从路牌前往下一地点"></button>
+        <button data-control="memory" aria-label="写下校园记忆"></button>
+        <button data-control="photo" aria-label="上传照片"></button>
+        <button data-control="send" aria-label="发送留言"></button>
+        <button data-control="help" aria-label="玩法说明"></button>
+        <button data-control="settings" aria-label="设置"></button>
+        <button data-control="share" aria-label="分享"></button>
+      </div>
+      <canvas id="wipe" hidden aria-hidden="true"></canvas>
+      <span id="status" role="status" class="sr"></span>
+      <div id="toast" role="status" hidden></div>
+    </section>
+    <p class="rotate">横屏浏览，校园全景更清楚</p>
+  </main>
+  <section id="ending" hidden aria-label="校园探索收尾"><div id="endingFrame" class="end-frame" tabindex="-1"></div></section>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <h2 id="panelTitle"></h2>
+    <div id="panelBody"></div>
+    <div id="panelActions"></div>
+  </dialog>
+  <script src="campus-v4/art.js"></script>
+  <script src="campus-v4/live/type.js"></script>
+  <script src="campus-v4/type-render.js"></script>
+  <script src="campus-v4/post-store.js"></script>
+  <audio id="campusMusic" loop preload="none" src="campus-v4/audio/campus-walk.mp3"></audio>
+  <script src="campus-v4/sound.js?v=3"></script>
+  <script src="campus-v4/explore.js?v=10"></script>
+  <script src="campus-v4/ending/endings.js?v=2"></script>
+</body>
+</html>
